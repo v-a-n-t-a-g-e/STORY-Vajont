@@ -1,0 +1,223 @@
+{
+  "storyboards": [
+    {
+      "id": "ab268d68-0ea2-4e85-8d73-f40c978fbda8",
+      "name": "Vajont Disaster",
+      "slides": [
+        {
+          "id": "b955f151-82e7-461b-95c4-657249376f6a",
+          "camera": {
+            "position": [
+              -764.4014872704893,
+              370.49690409399255,
+              -155.31049838920464
+            ],
+            "target": [
+              -183.00240490222862,
+              -6.118971984603592,
+              77.86334259173955
+            ],
+            "fov": 60
+          },
+          "transition": {
+            "duration": 3,
+            "vh": 75,
+            "continuous": false
+          },
+          "title": "",
+          "description": "Vajont Disaster\n\nOn 9 October 1963, around 260 million cubic meters of rock detached from Monte Toc and entered the Vajont reservoir.\n\nThe impact wave overtopped the dam and destroyed settlements downstream, killing about 2,000 people, largely civilians.\n\nRecords from the period show that slope instability had been observed before the event.",
+          "visibility": {
+            "projections": {
+              "0fe172bb-bfa1-4caa-8d9e-bd88f9257960": false,
+              "58b26ed8-6b38-45eb-ba80-c030f5f3821b": false,
+              "773c97f3-00cb-42be-a554-2dd29cc37b3a": false,
+              "9fd4bf24-a984-481a-b930-16981852ea17": false
+            }
+          }
+        },
+        {
+          "id": "4263db70-6d11-42c0-b7be-26132164168d",
+          "camera": {
+            "position": [
+              156.2259061203586,
+              112.12498242027597,
+              69.34109248753529
+            ],
+            "target": [
+              156.8784660973611,
+              111.98147956855261,
+              68.59706802022137
+            ],
+            "fov": 77
+          },
+          "transition": {
+            "duration": 3,
+            "vh": 75,
+            "continuous": false
+          },
+          "title": "",
+          "description": "The Vajont dam is a double-curvature arch built in the 1950s.\n\nFrom this point, the geometry of the wall and the narrow reservoir basin are clearly visible.",
+          "visibility": {
+            "projections": {
+              "0fe172bb-bfa1-4caa-8d9e-bd88f9257960": false,
+              "9fd4bf24-a984-481a-b930-16981852ea17": false,
+              "773c97f3-00cb-42be-a554-2dd29cc37b3a": false
+            }
+          }
+        },
+        {
+          "id": "44152293-327d-497f-97bd-a8dfb76751e1",
+          "camera": {
+            "position": [
+              820.479192097005,
+              334.78940749610825,
+              62.394223691037524
+            ],
+            "target": [
+              696.7213125016472,
+              262.71595646579146,
+              147.64113975471807
+            ],
+            "fov": 77
+          },
+          "transition": {
+            "duration": 3,
+            "vh": 75,
+            "continuous": false
+          },
+          "title": "",
+          "description": "This is Monte Toc, the slope above the reservoir.\n\nBefore October 1963, surveys and observations had already documented slope movement and instability in this area.\n\nOn 9 October 1963, a large landslide detached from Monte Toc and entered the reservoir.\n\nIn the model, the two main detached masses are visible.",
+          "visibility": {
+            "projections": {
+              "0fe172bb-bfa1-4caa-8d9e-bd88f9257960": false,
+              "9fd4bf24-a984-481a-b930-16981852ea17": false,
+              "773c97f3-00cb-42be-a554-2dd29cc37b3a": false,
+              "58b26ed8-6b38-45eb-ba80-c030f5f3821b": false
+            }
+          }
+        },
+        {
+          "id": "92ad6eee-620d-4612-8957-1b71752ca021",
+          "camera": {
+            "position": [
+              495.20741380674366,
+              149.43467757239935,
+              -122.54029543933902
+            ],
+            "target": [
+              494.36309961132486,
+              149.2971151675134,
+              -122.02240536975252
+            ],
+            "fov": 54
+          },
+          "transition": {
+            "duration": 3,
+            "vh": 75,
+            "continuous": false
+          },
+          "title": "",
+          "description": "After the landslide, most of the reservoir volume was occupied by slide material.\n\nWater was displaced, and the basin was filled by millions of cubic meters of rock and sediment.",
+          "visibility": {
+            "projections": {
+              "0fe172bb-bfa1-4caa-8d9e-bd88f9257960": false,
+              "9fd4bf24-a984-481a-b930-16981852ea17": false,
+              "58b26ed8-6b38-45eb-ba80-c030f5f3821b": false
+            }
+          }
+        },
+        {
+          "id": "5cf715fe-664f-498d-8db1-ebf277299279",
+          "camera": {
+            "position": [
+              378.73704308044387,
+              1147.8752342618557,
+              -343.19131231467605
+            ],
+            "target": [
+              14.463652145412137,
+              311.2418783844256,
+              7.590768228630206
+            ],
+            "fov": 54
+          },
+          "transition": {
+            "duration": 3,
+            "vh": 75,
+            "continuous": false
+          },
+          "title": "",
+          "description": "The displaced water overtopped the dam and moved down the valley as a destructive wave.\n\nLongarone and other settlements downstream were devastated within minutes: entire built areas were swept away, infrastructure was destroyed, and about 2,000 people were killed.",
+          "visibility": {
+            "projections": {
+              "0fe172bb-bfa1-4caa-8d9e-bd88f9257960": false,
+              "9fd4bf24-a984-481a-b930-16981852ea17": false,
+              "58b26ed8-6b38-45eb-ba80-c030f5f3821b": false,
+              "773c97f3-00cb-42be-a554-2dd29cc37b3a": false
+            }
+          }
+        },
+        {
+          "id": "eef08194-e92d-4a97-94c8-c444e1e7fc51",
+          "camera": {
+            "position": [
+              -374.611005410564,
+              53.001000000089476,
+              19
+            ],
+            "target": [
+              -373.62133238172635,
+              52.866409689082126,
+              18.9506771434906
+            ],
+            "fov": 81
+          },
+          "transition": {
+            "duration": 3,
+            "vh": 75,
+            "continuous": false
+          },
+          "title": "",
+          "description": "This point documents the extent of destruction in the built area.\n\nUrban fabric and infrastructure were heavily damaged within minutes.",
+          "visibility": {
+            "projections": {
+              "58b26ed8-6b38-45eb-ba80-c030f5f3821b": false,
+              "773c97f3-00cb-42be-a554-2dd29cc37b3a": false,
+              "9fd4bf24-a984-481a-b930-16981852ea17": false
+            }
+          }
+        },
+        {
+          "id": "e35b2c1d-96bb-40cf-b3f2-debc72ad7602",
+          "camera": {
+            "position": [
+              -471.4739687297429,
+              61.41979339744912,
+              -107.70879023707222
+            ],
+            "target": [
+              -470.5377738341889,
+              61.31200322703911,
+              -107.37424517777288
+            ],
+            "fov": 54
+          },
+          "transition": {
+            "duration": 1,
+            "vh": 75,
+            "continuous": false
+          },
+          "title": "",
+          "description": "This point documents the extent of destruction in the built area.\n\nUrban fabric and infrastructure were heavily damaged within minutes.",
+          "visibility": {
+            "projections": {
+              "58b26ed8-6b38-45eb-ba80-c030f5f3821b": false,
+              "773c97f3-00cb-42be-a554-2dd29cc37b3a": false
+            }
+          }
+        }
+      ],
+      "lastModified": "2026-06-17T12:29:07.720Z"
+    }
+  ]
+}

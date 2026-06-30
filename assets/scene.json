@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "objects": [
+    {
+      "id": "c87d0267-41d5-4143-b258-9b676377beb9",
+      "name": "smaller",
+      "type": "mesh",
+      "source": {
+        "kind": "imported",
+        "path": "models/smaller.glb"
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "visible": true
+    }
+  ],
+  "showGrid": true,
+  "clearColor": "#969696",
+  "camera": {
+    "position": [
+      148.18809700925414,
+      118.92116254671312,
+      86.88119711238589
+    ],
+    "target": [
+      162.75150589038364,
+      110.68995390304234,
+      61.90084781439614
+    ],
+    "fov": 60
+  },
+  "projections": [
+    {
+      "id": "58b26ed8-6b38-45eb-ba80-c030f5f3821b",
+      "name": "live_view_upload-1771080835-313039567355-1-Vajont_Diga_1960",
+      "imagePath": "projections/live_view_upload-1771080835-313039567355-1-Vajont_Diga_1960.jpg",
+      "transform": {
+        "position": [
+          156.89847848635904,
+          112.12498242027596,
+          68.57425064313941
+        ],
+        "rotation": [
+          -0.1905341818995106,
+          -0.7109579927806855,
+          -0.12520339153639137
+        ]
+      },
+      "fov": 42.5,
+      "near": 5,
+      "far": 596,
+      "visible": true
+    },
+    {
+      "id": "773c97f3-00cb-42be-a554-2dd29cc37b3a",
+      "name": "Dam",
+      "imagePath": "projections/Vajont_Dam_1963.jpg",
+      "transform": {
+        "position": [
+          486.84739770055586,
+          136.46267757311452,
+          -48.709139117763655
+        ],
+        "rotation": [
+          -2.797074316727886,
+          1.160916876512038,
+          2.8236509943005403
+        ]
+      },
+      "fov": 25,
+      "near": 5,
+      "far": 265,
+      "visible": true
+    },
+    {
+      "id": "9fd4bf24-a984-481a-b930-16981852ea17",
+      "name": "After",
+      "imagePath": "projections/Vajont1963_5.jpg",
+      "transform": {
+        "position": [
+          -418.1610074228237,
+          30.321793397628007,
+          147.19465047125556
+        ],
+        "rotation": [
+          -0.11951921256447151,
+          -1.393763007741577,
+          -0.11766851514834727
+        ]
+      },
+      "fov": 29,
+      "near": 5,
+      "far": 373,
+      "visible": true
+    },
+    {
+      "id": "0fe172bb-bfa1-4caa-8d9e-bd88f9257960",
+      "name": "After 2",
+      "imagePath": "projections/live_view_upload-1771072322-255011450170-1-Vajont1963_8.jpg",
+      "transform": {
+        "position": [
+          -374.611005410564,
+          53.00100000008947,
+          19
+        ],
+        "rotation": [
+          -1.2909980290700018,
+          -1.4240506460024402,
+          -1.2881167158500282
+        ]
+      },
+      "fov": 50,
+      "near": 5,
+      "far": 393,
+      "visible": true
+    }
+  ]
+}
